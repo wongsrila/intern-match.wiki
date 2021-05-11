@@ -1,5 +1,5 @@
 ## Understanding 💡
-* [terminal](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [terminal](https://github.com/wongsrila/intern-match/wiki/Terminal)
 * [Javascript](https://github.com/wongsrila/project-tech/wiki/Javascript)
 * [Node.js](https://github.com/wongsrila/intern-match/wiki/Node.js)
 
