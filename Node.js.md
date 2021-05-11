@@ -16,4 +16,5 @@ Javascript is redelijk makkelijk te leren. Die Javascript al kennen geeft een on
 Omdat Node.js een open-source platform is, moedigt ondersteuning en bijdragen aan die gericht zijn op de verbetering van het platform. Daarom weet je zeker dat het platform altijd verbeterd zal worden door de community en ook door zal groeien met veel support.
 
 #### Geweldige eco-systeem
+Omdat Node.js met NPM Packages werkt, heb je heel veel functionaliteiten die je na het installeren gelijk kan gebruiken. Hierdoor is het niet onnodig zelf alles opnieuw te verzinnen, maar kan je makkelijk een NPM Package installeren. NPM Packages geven vaak toegevoegde functionaliteiten aan je Node.js app.
 
