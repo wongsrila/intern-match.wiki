@@ -1,1 +1,4 @@
-Wat is Git en wat is Github? Git is een Distributed Version Control System (DCVS). Het is het meest populaire versiebeheersysteem onder developers
+Wat is Git en wat is Github? Git is een Distributed Version Control System (DCVS). Het is het meest populaire versiebeheersysteem onder developers. Wanneer ontwikkelaars iets maken (bijvoorbeeld een app), maken ze constant wijzigingen in de code door nieuwe versies uit te brengen tot en na de eerste officiële (niet-bèta) release.
+
+## Waarom gebruiken we Git & Github?
+Versiecontrolesystemen houden deze revisies recht, en slaan de wijzigingen in een centrale repository. Hierdoor kunnen ontwikkelaars eenvoudig samenwerken, omdat ze een nieuwe versie van de software kunnen downloaden, wijzigingen kunnen aanbrengen en de nieuwste revisie kunnen uploaden. Elke ontwikkelaar kan deze nieuwe wijzigingen zien, downloaden en bijdragen.
