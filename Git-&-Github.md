@@ -9,3 +9,24 @@ Git heeft drie hoofdtoestanden waarin bestanden zich kunnen bevinden: gecommit (
 * Committed houdt in dat alle data veilig opgeslagen is in je lokale database.
 * Modified betekent dat je het bestand hebt gewijzigd maar dat je nog niet naar je database gecommit hebt.
 * Staged betekent dat je al hebt aangegeven dat de huidige versie van het aangepaste bestand in je volgende commit meegenomen moet worden.
+
+![De 3 stages van Git](https://git-scm.com/book/en/v2/images/areas.png)
+
+De algemene workflow met Git gaat ongeveer zo:
+
+* Je bewerkt bestanden in je working tree.
+* Je staged een selectie van die wijzigingen die je in de volgende commit wilt hebben, dit voegt alleen die wijzigingen in de staging area toe.
+* Je maakt een commit, hierbij worden snapshots gemaakt van alle bestanden in de staging area en verzameld en deze worden voorgoed in je Git directory bewaard.
+
+## Git installeren op je Macbook
+1. Je kan Git op verschillende manieren installeren. Ik ga het doen door middel van Brew. Als je nog geen Brew geïnstalleerd hebt, kun je met dit commando in je terminal uitvoeren:
+
+`$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
+2. De volgende commando is:
+
+`$ brew install git`
+
+3. Als je alles goed hebt geïnstalleerd, kan je de volgende commando uitvoeren en zie je de versie van Git:
+
+`$ git --version`
