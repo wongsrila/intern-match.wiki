@@ -30,3 +30,30 @@ De algemene workflow met Git gaat ongeveer zo:
 3. Als je alles goed hebt geïnstalleerd, kan je de volgende commando uitvoeren en zie je de versie van Git:
 
 `$ git --version`
+
+## Basis Git commando’s 
+
+Laat Git weten wie je bent:
+
+`$ git config --global user.name "Sam Smith"`
+
+`$ git config --global user.email sam@example.com`
+
+Maak een lokale repository aan:
+
+`$ git init`
+
+Kopieer een lokale/online repository:
+
+`$ git clone /path/to/repository`
+
+`$ git clone username@host:/path/to/repository`
+
+
+Commit je aanpassingen:
+
+`$ git commit -m "Commit message"`
+
+Push je aanpassingen:
+
+`$git push origin master`
