@@ -74,3 +74,22 @@ input[type='text'] {
   left: 40%;
 }
 ```
+
+#### De derde laag:
+
+``` JavaScript
+$(document).ready(function() {
+    $(‘input’).hide();
+    $(‘ol’).sortable({items: ‘li’,
+        update: function(event, ui) {
+            var new_order = $(‘ol’).sortable(‘toArray’);
+            $.each(new_order, function(i, element) {
+                $(‘input[name=‘+element+’]‘).attr(‘value’, i+1);
+            });
+            $.post(“save_order.php”, {
+                ‘new_order’: $(‘form’).serialize()
+            })
+        }
+    });
+});
+```
