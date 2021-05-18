@@ -15,4 +15,4 @@ const dog = {
 dog.talk();
 ```
 
-
+Bij het aanroepen van een functie met behulp van puntnotatie zoals in het voorbeeld hierboven, verwijst `this` naar alles wat aan de linker kant staat van de punt.
