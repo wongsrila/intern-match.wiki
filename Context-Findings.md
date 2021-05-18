@@ -16,3 +16,16 @@ dog.talk();
 ```
 
 Bij het aanroepen van een functie met behulp van puntnotatie zoals in het voorbeeld hierboven, verwijst `this` naar alles wat aan de linker kant staat van de punt.
+
+## Explicit Binding
+Er zijn een paar voorgedefinieerde methoden die het gedrag van `this` veranderen, je kan deze methoden onthouden met de afkorting CAB.
+
+* Call
+* Apply
+* Bind
+
+#### Call
+Stel dat je een functie wilt aanroepen en deze een specifiek object wilt geven om aan `this` toe te wijzen. Je kan dit doen door `call(...)` te gebruiken.
+
+
+E dfen v
