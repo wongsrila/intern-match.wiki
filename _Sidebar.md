@@ -10,5 +10,7 @@
 * [Hoisting findings](https://github.com/wongsrila/intern-match/wiki/Hoisting-Findings)
 
 ## Back-end
-
+* [Git & Github](https://github.com/wongsrila/intern-match/wiki/Git-&-Github)
+* [Node.js](https://github.com/wongsrila/intern-match/wiki/Node.js)
+* [Terminal](https://github.com/wongsrila/intern-match/wiki/Terminal)
 ## Research
