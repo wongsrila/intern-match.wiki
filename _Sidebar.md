@@ -1,8 +1,13 @@
 ## Concept
-[Ideas & Concepts](https://github.com/wongsrila/intern-match/wiki/Ideas-&-Concepts)
-[Requirements list](https://github.com/wongsrila/intern-match/wiki/Requirements-List)
+* [Ideas & concepts](https://github.com/wongsrila/intern-match/wiki/Ideas-&-Concepts)
+* [Requirements list](https://github.com/wongsrila/intern-match/wiki/Requirements-List)
 
 ## Front-end
+* [Progressive Enhancement](https://github.com/wongsrila/intern-match/wiki/Progressive-Enhancement)
+* [Closure findings](https://github.com/wongsrila/intern-match/wiki/Closure-Findings)
+* [Context findings](https://github.com/wongsrila/intern-match/wiki/Context-Findings)
+* [Scope findings](https://github.com/wongsrila/intern-match/wiki/Scope-Findings)
+* [Hoisting findings](https://github.com/wongsrila/intern-match/wiki/Hoisting-Findings)
 
 ## Back-end
 
