@@ -1,6 +1,7 @@
 ## Concept
 * [Ideas & concepts](https://github.com/wongsrila/intern-match/wiki/Ideas-&-Concepts)
 * [Requirements list](https://github.com/wongsrila/intern-match/wiki/Requirements-List)
+* [Design](https://github.com/wongsrila/intern-match/wiki/Design)
 
 ## Front-end
 * [Progressive Enhancement](https://github.com/wongsrila/intern-match/wiki/Progressive-Enhancement)
