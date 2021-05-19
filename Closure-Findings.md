@@ -8,15 +8,18 @@ De closure heeft 3 scope chains:
 Een voorbeeld van een simpele closure:
 
 ``` javascript
-function outer() {
-   var b = 10;
-   function inner() {
-        
-         var a = 20; 
-         console.log(a+b);
-    }
-   return inner;
+function OuterFunction() {
+  var outerVariable = 100;
+
+  function InnerFunction() {
+    console.log(outerVariable);
+  }
+
+  return InnerFunction;
 }
+var innerFunc = OuterFunction();
+
+innerFunc(); // logt 100
 ```
 
 ## Bronnen
