@@ -47,3 +47,7 @@ console.log(c); // logt nog nu wel 'third'
 const c;
 ```
 
+## Bronnen
+Dani Krossing. (2018, 4 juni). 18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial. YouTube. https://www.youtube.com/watch?v=ppMlvGMT2qE
+
+Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Medium. https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
