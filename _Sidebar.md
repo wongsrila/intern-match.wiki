@@ -14,4 +14,6 @@
 * [Git & Github](https://github.com/wongsrila/intern-match/wiki/Git-&-Github)
 * [Node.js](https://github.com/wongsrila/intern-match/wiki/Node.js)
 * [Terminal](https://github.com/wongsrila/intern-match/wiki/Terminal)
+
 ## Research
+* [MVC Model](https://github.com/wongsrila/intern-match/wiki/MVC)
