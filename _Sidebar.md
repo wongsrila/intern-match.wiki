@@ -3,6 +3,9 @@
 * [Requirements list](https://github.com/wongsrila/intern-match/wiki/Requirements-List)
 * [Design](https://github.com/wongsrila/intern-match/wiki/Design)
 
+## Configuration 
+* [Deployment](https://github.com/wongsrila/intern-match/wiki/Deployment)
+
 ## Front-end
 * [Progressive Enhancement](https://github.com/wongsrila/intern-match/wiki/Progressive-Enhancement)
 * [Closure findings](https://github.com/wongsrila/intern-match/wiki/Closure-Findings)
