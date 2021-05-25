@@ -6,14 +6,14 @@
 ## Configuration 
 * [Deployment](https://github.com/wongsrila/intern-match/wiki/Deployment)
 
-## Front-end
+## Client-side
 * [Progressive Enhancement](https://github.com/wongsrila/intern-match/wiki/Progressive-Enhancement)
 * [Closure findings](https://github.com/wongsrila/intern-match/wiki/Closure-Findings)
 * [Context findings](https://github.com/wongsrila/intern-match/wiki/Context-Findings)
 * [Scope findings](https://github.com/wongsrila/intern-match/wiki/Scope-Findings)
 * [Hoisting findings](https://github.com/wongsrila/intern-match/wiki/Hoisting-Findings)
 
-## Back-end
+## Server-side
 * [Git & Github](https://github.com/wongsrila/intern-match/wiki/Git-&-Github)
 * [Node.js](https://github.com/wongsrila/intern-match/wiki/Node.js)
 * [Terminal](https://github.com/wongsrila/intern-match/wiki/Terminal)
