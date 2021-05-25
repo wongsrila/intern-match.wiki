@@ -28,3 +28,8 @@ ESLinter is een populaire Linter die veel kan. Zelf gebruik ik ook de ESLinter. 
 2. Vervolgens installeer je ESLinter op je machine: `npm install eslint --global`
 
 3. Nu je ESLint hebt geïnstalleerd, open je een project via de terminal en ga je naar die directorie. Voer dan de volgende comando uit om een ESLint file te generen: `eslint --init`. Je krijgt dan vervolgens allemaal vragen te zien. Om meer hier over te weten ga naar [basis tutorial](https://medium.com/alturasoluciones/eslint-basic-configuration-18b2109d98ec)
+
+## Bronnen
+T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-Driven E2E Automation with Code-like Flexibility for Your Most Resilient Tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+
+Alvarez, A. J. A. (2018, 22 mei). Eslint Basic Configuration - AlturaSoluciones. Medium. https://medium.com/alturasoluciones/eslint-basic-configuration-18b2109d98ec
