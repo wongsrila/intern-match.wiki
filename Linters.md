@@ -19,3 +19,12 @@ Als laatst checken Linters ook naar fouten in de code die gevoelig zijn voor de 
 
 #### Potentiële fouten (code smells)
 code smells is een teken dat er iets mis is met uw code. Het is handig dat het automatisch wordt gedetecteerd.
+
+## ESLinter
+ESLinter is een populaire Linter die veel kan. Zelf gebruik ik ook de ESLinter. Om ESLinter ook te gebruiken heb ik een stappenplan gemaakt:
+
+1. Om te kunnen beginnen, is het hebben van NPM noodzakelijk
+
+2. Vervolgens installeer je ESLinter op je machine: `npm install eslint --global`
+
+3. Nu je ESLint hebt geïnstalleerd, open je een project via de terminal en ga je naar die directorie. Voer dan de volgende comando uit om een ESLint file te generen: `eslint --init`. Je krijgt dan vervolgens allemaal vragen te zien. Om meer hier over te weten ga naar [basis tutorial](https://medium.com/alturasoluciones/eslint-basic-configuration-18b2109d98ec)
