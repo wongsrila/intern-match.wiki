@@ -14,5 +14,8 @@ De meest simpele en meer essentiële soort controles die een linter kan bieden, 
 #### Naleving van codestandaarden
 Een ander essentieel type controle dat linters bieden, is de naleving van codestandaarden
 
+#### Veiligheid checks
+Als laatst checken Linters ook naar fouten in de code die gevoelig zijn voor de veiligheid van bijvoorbeeld data.
+
 #### Potentiële fouten (code smells)
 code smells is een teken dat er iets mis is met uw code. Het is handig dat het automatisch wordt gedetecteerd.
