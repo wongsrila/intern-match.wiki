@@ -5,6 +5,7 @@
 
 ## Configuration 
 * [Deployment](https://github.com/wongsrila/intern-match/wiki/Deployment)
+* [Linters](https://github.com/wongsrila/intern-match/wiki/Linters)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/wongsrila/intern-match/wiki/Progressive-Enhancement)
