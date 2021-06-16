@@ -2,6 +2,7 @@
 * [Ideas & concepts](https://github.com/wongsrila/intern-match/wiki/Ideas-&-Concepts)
 * [Requirements list](https://github.com/wongsrila/intern-match/wiki/Requirements-List)
 * [Design](https://github.com/wongsrila/intern-match/wiki/Design)
+* [Werking van de app](#)
 
 ## Configuration 
 * [Deployment](https://github.com/wongsrila/intern-match/wiki/Deployment)
