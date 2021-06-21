@@ -1,0 +1,1 @@
+Een teksteditor is een type computerprogramma dat platte tekst bewerkt. Zulke programma's worden soms "notepad"-software genoemd, naar de naam Microsoft Notepad. Teksteditors worden geleverd met besturingssystemen en softwareontwikkelingspakketten en kunnen worden gebruikt om bestanden zoals configuratiebestanden, documentatiebestanden en broncode van programmeertaal te wijzigen.
