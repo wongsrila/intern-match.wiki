@@ -22,3 +22,4 @@
 * [MVC Model](https://github.com/wongsrila/intern-match/wiki/MVC)
 
 ## Meta
+* [Bronnen](https://github.com/wongsrila/intern-match/wiki/Bronnen)
