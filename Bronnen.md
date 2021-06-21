@@ -11,3 +11,5 @@ Git - Book. (n.d.). Git-Scm. Retrieved June 21, 2021, from https://git-scm.com/b
 Working with Color Themes. (n.d.). Kde. Retrieved June 21, 2021, from https://docs.kde.org/trunk5/en/kate/katepart/color-themes.html
 
 Jackson, B. (2021, June 8). 13 Best Text Editors to Speed up Your Workflow. Kinsta. https://kinsta.com/blog/best-text-editors/#visual-studio-code
+
+JavaScript Style Guide. (n.d.). W3schools. Retrieved June 21, 2021, from https://www.w3schools.com/js/js_conventions.asp
