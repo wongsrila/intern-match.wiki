@@ -37,5 +37,7 @@ $ heroku config:set PORT=3000
 $ heroku open
 ```
 
+https://guarded-lake-74513.herokuapp.com/
+
 ## Bronnen
 Safai, N. (2019, 12 augustus). How to deploy your Node.js / MongoDB app to the web, using Heroku. Medium. https://medium.com/make-school/how-to-deploy-your-node-js-mongodb-app-to-the-web-using-heroku-63d4bccf2675
