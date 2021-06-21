@@ -17,4 +17,5 @@ Kleurthema's bepalen de kleuren van het tekstbewerkingsgebied en de syntaxisacce
 
 Ik gebruik zelf de `One Dark Pro` thema voor Visual Studio Code. Ik vind het een fijne thema met kleurrijke syntaxisaccentuering.
 
-## 
+## Extentions
+In mijn editor gebruik ik al best wel wat extentions. Dit heb ik over het jaar uitgebreid: `vscode-icons`, `Prettier`, `One Dark Pro`, `Live Server`, `ESLint`, `EJS language support`.
