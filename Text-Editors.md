@@ -19,3 +19,5 @@ Ik gebruik zelf de `One Dark Pro` thema voor Visual Studio Code. Ik vind het een
 
 ## Extentions
 In mijn editor gebruik ik al best wel wat extentions. Dit heb ik over het jaar uitgebreid: `vscode-icons`, `Prettier`, `One Dark Pro`, `Live Server`, `ESLint`, `EJS language support`.
+
+`vscode-icons` is een plugin om te iconen voor de bestanden aan te passen naar een mooiere icoon. ` Prettier` is een code formatter die je code opschoont en de syntaxissen goed zetten. `One Dark Pro` is een color theme die de kleuren van de UI aanpast. `Live Server` is een plugin die een server voor je HTML website in de browser opent, maakt. `ESLint` is een linter die door heel veel mensen worden gebruikt. En als laatst hebben we `EJS language support`. Dit is voor de kleuring van de EJS module. Dit maakt het coderen met EJS een stuk overzichtelijker.
